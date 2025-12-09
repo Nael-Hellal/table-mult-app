@@ -1,0 +1,15 @@
+.container-fluid{
+    background-color: rgb(53, 53, 53);
+}
+
+.navbar-brand{
+    color: yellowgreen;
+}
+
+.nav-link{
+    color: white;
+}
+
+.nav-link.active{
+    color: white;
+}
